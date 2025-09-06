@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajid Ali Portfolio</title>
+    <link rel="stylesheet" href="NewPortfolio.css">
+</head>
+<body>
+     <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-size:14px; opacity:.8">Portfolio</div>
+          <div style="line-height:2; font-size:16px">Sajid Ali</div>
+        </div>
+      </div>
+      <nav class="links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeBtn" aria-label="Toggle theme">🌙 Theme</button>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+    <div class="container mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" style="width:100%" id="themeBtn2" aria-label="Toggle theme (mobile)">🌙 Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div>
+        <span class="chip">Available for freelance · Pakistan</span>
+        <h1>Hi, I'm <span style="color:var(--accent)">Sajid Ali</span><br/>Frontend Developer</h1>
+        <p>I craft fast, accessible, and beautiful web experiences with HTML, CSS, and JavaScript. I love building clean UI, smooth micro‑interactions, and pixel‑perfect layouts.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+          
+        </div>
+        <div class="muted" style="margin-top:10px; font-size:14px">Response within 12 hours · Remote friendly</div>
+      </div>
+      <div class="card3d" id="tilt">
+        <div class="grid">
+          <div>
+            <h3 style="margin:0 0 8px">Core Stack</h3>
+            <ul class="muted" style="padding-left:18px; margin:0">
+              <li>HTML5, Semantic & SEO</li>
+              <li>CSS3, Flex/Grid, Animations</li>
+              <li>JavaScript (ES6+)</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin:0 0 8px">Highlights</h3>
+            <ul class="muted" style="padding-left:18px; margin:0">
+              <li>Responsive by default</li>
+              <li>Accessible components</li>
+              <li>Performance‑first mindset</li>
+            </ul>
+          </div>
+        </div>
+        <span class="float">Drag your mouse ↗ for 3D</span>
+        <div class="orb" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="sec-head">
+        <h2>Featured Projects</h2>
+        <span class="muted">Hand‑picked work that I’m proud of</span>
+      </div>
+      <div class="grid">
+        <article class="project reveal" data-title="Calculator" data-summary="Add,Substract,Divide and Multiply any value." data-stack="HTML, CSS, JS" data-link-demo="#" data-link-code="#">
+          <div class="thumb">Calculator
+            <img src="cal.PNG" alt="">
+          </div>
+          <div class="body">
+            <strong>Calculator
+            </strong>
+            <div class="muted">Add. Sub. Divide. Multiply</div>
+            <div class="tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn" data-open>Details</button>
+            
+          </div>
+        </article>
+
+        <article class="project reveal" data-title="To-Do App" data-summary="The to do app is used to add you work that you can do." data-stack="HTML, CSS, JS" data-link-demo="#" data-link-code="#">
+          <div class="thumb">To-Do App
+              <img src="to do.PNG" alt="">
+
+          </div>
+          <div class="body">
+            <strong>To-Do App
+
+            </strong>
+            <div class="muted">Add your work & Note.</div>
+            <div class="tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn" data-open>Details</button>
+            
+          </div>
+        </article>
+
+        <article class="project reveal" data-title="Portfolio" data-summary="Your personal portfolio for your buisness growth." data-stack="HTML, CSS, JS" data-link-demo="#" data-link-code="#">
+          <div class="thumb">Portfolio
+            <img src="port.PNG" alt="">
+          </div>
+          <div class="body">
+            <strong>Personal Portfolio</strong>
+            <div class="muted">Cards · Products · Layout. Buisness</div>
+            <div class="tags">
+             <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span> <span class="tag">Grid</span><span class="tag">Animation</span><span class="tag">State</span>
+            </div>
+          </div>
+          <div class="actions">
+            <button class="btn" data-open>Details</button>
+         
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="sec-head">
+        <h2>Skills</h2>
+        <span class="muted">Level reflects hands‑on usage</span>
+      </div>
+      <div class="skills">
+        <div class="skill reveal">
+          <div style="display:flex;justify-content:space-between"><strong>HTML</strong><span>95%</span></div>
+          <div class="bar" aria-hidden="true"><span style="width:95%"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div style="display:flex;justify-content:space-between;"><strong>CSS</strong><span>90%</span></div>
+          <div class="bar"><span style="width:90%"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div style="display:flex;justify-content:space-between"><strong>JavaScript</strong><span>85%</span></div>
+          <div class="bar"><span style="width:85%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="sec-head">
+        <h2>Experience</h2>
+        <span class="muted">What I’ve done recently</span>
+      </div>
+      <div class="timeline">
+        <div class="t-item reveal">
+          <strong>Frontend Developer · Freelance</strong>
+          <div class="muted">2023 — Present</div>
+          <p>Designed and built responsive landing pages, buisness website and portfolio sites. Optimized asset loading and CSS architecture to reduce CLS and improve Lighthouse scores.</p>
+        </div>
+        <div class="t-item reveal">
+          <strong>Web Designer · Freelance</strong>
+          <div class="muted">2021 — 2023</div>
+          <p>We build custom website as client information like buisness,landing pages,portfolio and implemented accessible navigation for multi‑page sites.</p>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Contact -->
+    <section id="about">
+      <div class="sec-head">
+        <h2>About</h2>
+        <span class="muted">A little about me</span>
+      </div>
+      <p class="reveal muted">I’m a frontend developer focused on building delightful interfaces with semantic HTML, modern CSS, and JavaScript. I care about accessibility, performance, and developer experience. Outside of work, I explore motion design and small UX experiments.</p>
+    </section>
+
+    <section id="contact">
+      <div class="sec-head">
+        <h2>Contact</h2>
+        <span class="muted">Let’s build something great</span>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; justify-content:space-between; flex-wrap:wrap">
+          <button class="btn primary" type="submit">Send Message</button>
+              <p id="note"></p>
+          <span id="formNote" class="muted" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+ <!-- Footer -->
+  <footer class="container">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap">
+      <span>© <span id="year"></span> Sajid Ali. All rights reserved.</span>
+      <div style="display:flex; gap:10px; align-items:center">
+        <a href="https://github.com/SajidAliDev1" aria-label="GitHub" title="GitHub">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.4c.6.11.82-.26.82-.58v-2.02c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.76.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.31-5.48-1.34-5.48-5.96 0-1.32.47-2.39 1.24-3.24-.12-.3-.54-1.55.12-3.24 0 0 1.02-.33 3.35 1.24.97-.27 2-.41 3.03-.41s2.06.14 3.03.41c2.33-1.57 3.35-1.24 3.35-1.24.66 1.69.24 2.94.12 3.24.77.85 1.24 1.92 1.24 3.24 0 4.63-2.81 5.64-5.49 5.95.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sajid-ali-843b26382/" aria-label="LinkedIn" title="LinkedIn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.85 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V24h-4V8.5zm7.5 0h3.8v2.1h.05c.53-1 1.83-2.1 3.77-2.1 4.03 0 4.78 2.66 4.78 6.12V24h-4v-7.2c0-1.72-.03-3.93-2.4-3.93-2.4 0-2.77 1.86-2.77 3.8V24h-4V8.5z"/></svg>
+        </a>
+        <button class="theme-toggle" id="toTop" title="Back to top">↑ Top</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card" role="document">
+      <div class="modal-head">
+        <strong id="mTitle">Project</strong>
+        <button class="btn" id="mClose" aria-label="Close">Close</button>
+      </div>
+      <div class="modal-body">
+        <p id="mSummary" class="muted"></p>
+        <p><strong>Stack:</strong> <span id="mStack"></span></p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+          <a id="mLive" class="btn primary" href="#" target="_blank" rel="noreferrer noopener"></a>
+          <a id="mCode" class="btn" href="#" target="_blank" rel="noreferrer noopener"></a>
+        </div>
+      </div>
+    </div>
+  </div>
+    <script src="NewPortfolio.js"></script>
+</body>
+</html>
